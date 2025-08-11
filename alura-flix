@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>ALURAFLIX</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    header {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    h1, h2 {
+      font-family: 'Bebas Neue', sans-serif;
+    }
+    .main-video {
+      margin-bottom: 40px;
+    }
+    .video-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    iframe {
+      border: none;
+      width: 320px;
+      height: 180px;
+    }
+    /* Vídeo principal maior */
+    .main-video iframe {
+      width: 560px;
+      height: 315px;
+    }
+  </style>
+</head>
+<body>
+  <header>ALURAFLIX</header>
+
+  <h1>Trailer do Homem-Aranha</h1>
+  <div class="main-video">
+    <iframe
+      src="https://www.youtube.com/embed/gt_fAE1Eg2Q"
+      title="Trailer Homem-Aranha Filme"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <h2>Vídeos dos Banheiristas & Aranhaverso</h2>
+  <div class="video-row">
+    <!-- Banheiristas 1 -->
+    <iframe
+      src="https://www.youtube.com/embed/_6X6D2GoWXQ"
+      title="Desafio Banheiristas #1"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+
+    <!-- Banheiristas 2 -->
+    <iframe
+      src="https://www.youtube.com/embed/1dfIyVOeCpQ"
+      title="Desafio Banheiristas #2"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+
+    <!-- Banheiristas 3 -->
+    <iframe
+      src="https://www.youtube.com/embed/lfXMiTjoiN0"
+      title="Desafio Banheiristas #3"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+
+    <!-- Banheiristas 4 -->
+    <iframe
+      src="https://www.youtube.com/embed/y0j7axn0diY"
+      title="Desafio Banheiristas #4"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+
+    <!-- Banheiristas 5 -->
+    <iframe
+      src="https://www.youtube.com/embed/CaBrjqLzaXQ"
+      title="Desafio Banheiristas #5"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+
+    <!-- Aranhaverso -->
+    <iframe
+      src="https://www.youtube.com/embed/4SVHhq7Fjl0"
+      title="Trailer Aranhaverso"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</body>
+</html>
